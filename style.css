@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F5F7FA;
+}
+
+.header {
+    background: #163769;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0 5px 0;
+}
+
+.logo {
+    margin: 0;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.subtitle {
+    margin-top: 4px;
+    font-size: 1em;
+}
+
+.nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #ffce00;
+}
+
+.hero {
+    background: #e2ebfa;
+    text-align: center;
+    padding: 40px 0 20px 0;
+}
+
+.hero h2 {
+    color: #163769;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    margin-top: 0;
+    color: #345280;
+}
+
+.services {
+    text-align: center;
+    background: #fff;
+    padding: 40px 0 30px 0;
+}
+
+.services h3 {
+    color: #163769;
+    margin-bottom: 22px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 0 auto;
+    max-width: 900px;
+}
+
+.card {
+    background: #e2ebfa;
+    border: 2px solid #163769;
+    border-radius: 6px;
+    padding: 20px;
+    width: 230px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.card h4 {
+    color: #163769;
+    margin-bottom: 7px;
+}
+
+.card p {
+    color: #345280;
+    font-size: 1em;
+}
+
+.contact {
+    background: #e2ebfa;
+    text-align: center;
+    padding: 32px 0 16px 0;
+}
+
+.contact h3 {
+    color: #163769;
+    margin-bottom: 5px;
+}
+
+.contact a, .contact span {
+    color: #163769;
+    font-weight: 500;
+    font-size: 1.1em;
+}
+
+.footer {
+    background: #163769;
+    color: #fff;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 0.95em;
+    letter-spacing: 0.03em;
+}
